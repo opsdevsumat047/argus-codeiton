@@ -1,6 +1,6 @@
 # ARGUS
 
-ARGUS is a static code review tool developed by Team 46 for the 2026 CodeITon hackathon. It helps a reviewer answer a practical question after a code change: which findings need attention, and where in the code can the reviewer check the evidence?
+Our team, Team 46, finished in the top 20 at the 2026 CodeITon hackathon. We built ARGUS for shift-left security review. When a developer changes a function or a route, ARGUS surfaces the affected findings during code review so a reviewer can inspect the evidence before release.
 
 ## My contribution
 
